@@ -1,4 +1,3 @@
-#COSC 3P96 Project | 7484983 | la21vp
 #I had to use Python 3.11 to import tensorflow and numpy, likely have to do this as well if running yourself!
 #To download the numpy I had to use pip install "numpy<2.0" to get around restrictions for getting the initial celeb_a files, this may be a problem for you as well.
 #To download the Celeb_A dataset I used the official website (https://mmlab.ie.cuhk.edu.hk/projects/CelebA.html)'s Google Drive link (see: "please download the dataset using Google Drive")
